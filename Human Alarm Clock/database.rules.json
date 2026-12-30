@@ -1,8 +1,0 @@
-{
-  "rules": {
-    "humanAlarmClock": {
-      ".read": true,
-      ".write": true
-    }
-  }
-}
