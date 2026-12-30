@@ -1,0 +1,8 @@
+{
+  "rules": {
+    "humanAlarmClock": {
+      ".read": true,
+      ".write": "auth != null && auth.uid === '2K3WQfcQIqPS7AIkuN4T91chYsw1'"
+    }
+  }
+}

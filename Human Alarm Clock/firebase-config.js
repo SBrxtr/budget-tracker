@@ -15,10 +15,4 @@ const firebaseConfig = {
 export const firebaseApp = initializeApp(firebaseConfig);
 export const auth = getAuth(firebaseApp);
 export const database = getDatabase(firebaseApp);
-export const USER_ROLES = Object.freeze({
-  "2K3WQfcQIqPS7AIkuN4T91chYsw1": "admin",
-  "gSQITjZdFkPEgBN7Fx0g6RpfwL72": "client"
-});
-export function getUserRole(user) {
-  return user ? USER_ROLES[user.uid] || null : null;
-}
+export const OWNER_UID = "2K3WQfcQIqPS7AIkuN4T91chYsw1";
