@@ -3,7 +3,6 @@ import { getDatabase } from "https://www.gstatic.com/firebasejs/11.6.0/firebase-
 
 const firebaseConfig = {
   apiKey: "AIzaSyAU71gVrPg0Rp7PT95aPMtmmSabhEUvnzw",
-  authDomain: "human-alarm-clock.firebaseapp.com",
   databaseURL: "https://human-alarm-clock-default-rtdb.asia-southeast1.firebasedatabase.app",
   projectId: "human-alarm-clock",
   storageBucket: "human-alarm-clock.firebasestorage.app",
